@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f1e9">
+<meta name="description" content="Tủ Đọc Quang Âm — tiếp tục đọc đúng chương và lưu dấu trang trên thiết bị.">
+<link rel="canonical" href="https://phuongluvcar.github.io/quang-am/">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Quang Âm">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+<title>Tủ Đọc Quang Âm — Đọc tiếp</title>
+<script src="./app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Đến nội dung</a>
+<header class="site-header">
+<div class="header-inner">
+  <div class="brand"><span class="seal" aria-hidden="true">光</span><span>TỦ ĐỌC QUANG ÂM</span></div>
+  <span class="header-meta">SỔ TAY ĐỌC TRUYỆN <span aria-hidden="true">/</span> 2026</span>
+</div>
+</header>
+<main id="main" class="main-shell">
+  <div class="masthead">
+    <div>
+      <p class="eyebrow">NHĨ CĂN <span class="dot">·</span> 光阴之外</p>
+      <h1>Quang Âm <em>Chi Ngoại.</em></h1>
+      <p class="intro">Một lần chạm để trở lại mạch truyện đang dở.</p>
+    </div>
+    <div class="masthead-sign" aria-hidden="true"><span>光</span><span>阴</span><span>之</span><span>外</span></div>
+  </div>
+  <section class="hero-card priority-reader" aria-labelledby="tien-heading">
+    <p class="eyebrow eyebrow-red">NGUỒN 01 / ƯU TIÊN</p>
+    <h2 id="tien-heading">Tiên Hiệp Lâu · Chương <span id="tien-chapter">1261</span></h2>
+    <p class="panel-hint">Dấu trang riêng theo số chương của Tiên Hiệp Lâu, không ảnh hưởng tiến độ các nguồn khác.</p>
+    <a class="btn btn-primary" id="tien-open" href="https://lautienhiep.vercel.app/books/604-quang-am-chi-ngoai" target="_blank" rel="noopener noreferrer">Mở mục lục Tiên Hiệp Lâu ↗</a>
+    <p class="link-context">Chọn chương đã lưu tại mục lục. Số chương có thể khác bản TruyenHay.</p>
+    <form id="tien-form" class="chapter-form">
+      <label class="field-label" for="tien-input">Cập nhật chương Tiên Hiệp Lâu (1–2072)</label>
+      <div class="tien-form-row"><input id="tien-input" type="text" inputmode="numeric" autocomplete="off" value="1261"><button class="btn btn-small btn-primary" type="submit">Lưu chương</button></div>
+      <p id="tien-status" class="form-message" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+  <div class="workspace">
+    <section class="hero-card" aria-labelledby="progress-heading">
+      <div class="section-line">
+        <span class="eyebrow eyebrow-red">01 <span class="thin-slash">/</span> TRANG ĐANG ĐỌC</span>
+        <span class="saved-indicator" id="saved-indicator"><span class="saved-dot" aria-hidden="true"></span><span>Đã lưu trên thiết bị</span></span>
+      </div>
+      <div class="book-details">
+        <p class="minor-label">DẤU TRANG HIỆN TẠI</p>
+        <h2 id="progress-heading">Chương <span id="chapter-number">614</span></h2>
+        <div class="read-meta"><span class="source-chip"><span class="source-chip-dot" aria-hidden="true"></span><span id="source-name">TruyenHay</span></span><span class="last-seen" id="last-updated">Tiến độ được lưu riêng trên thiết bị</span></div>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" id="read-now" target="_blank" rel="noopener noreferrer" href="https://truyenhay.app/quang-am-chi-ngoai-truyen-chu/chuong-614">
+          <span>Đọc tiếp chương <span id="read-now-number">614</span></span><span class="north-east" aria-hidden="true">↗</span>
+        </a>
+        <p class="link-context">Đọc nguyên văn tại nguồn đã chọn</p>
+        <a id="alternate-source" class="alternate-source" target="_blank" rel="noopener noreferrer" href="https://vietnamthuquan.eu/TacPham/quang-am-chi-ngoai-26684/chuong-614">Mở cùng chương ở nguồn dự phòng <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="chapter-controls" aria-label="Di chuyển chương">
+        <a id="previous" href="https://truyenhay.app/quang-am-chi-ngoai-truyen-chu/chuong-613" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">←</span> <span>Chương <b id="previous-number">613</b></span></a>
+        <a id="next" href="https://truyenhay.app/quang-am-chi-ngoai-truyen-chu/chuong-615" target="_blank" rel="noopener noreferrer"><span>Chương <b id="next-number">615</b></span> <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="progress-guard">
+        <div class="max-marker">
+          <div><span class="minor-label">MỐC CAO NHẤT TỪNG MỞ</span><strong>Chương <span id="highest-number">614</span></strong></div>
+          <button id="restore-highest" class="recover-button" type="button" hidden>Quay lại mốc này <span aria-hidden="true">↗</span></button>
+        </div>
+        <button id="restore-previous" class="undo-button" type="button" hidden>Khôi phục dấu trang trước: chương <span id="previous-bookmark"></span> <span aria-hidden="true">↶</span></button>
+      </div>
+      <p class="status-line" role="status" aria-live="polite" id="feedback"></p>
+    </section>
+    <section class="side-panel" aria-labelledby="quick-title">
+      <div class="section-line">
+        <span class="eyebrow eyebrow-red">02 <span class="thin-slash">/</span> ĐIỀU KHIỂN</span>
+        <span class="side-meta">DẤU TRANG CÁ NHÂN</span>
+      </div>
+      <h2 id="quick-title">Cập nhật chương</h2>
+      <p class="panel-hint">Dấu trang TruyenHay và Thư Quán. Mốc Tiên Hiệp Lâu được lưu riêng ở phía trên.</p>
+      <form id="update-form" class="chapter-form">
+        <label class="field-label" for="chapter-input">Số chương hoặc đường dẫn</label>
+        <input id="chapter-input" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="Ví dụ: 617 hoặc dán URL" value="614">
+        <div class="form-actions">
+          <button class="btn btn-small btn-primary" type="submit">Cập nhật dấu trang</button>
+          <button class="btn btn-small btn-secondary" id="paste-link" type="button">Dán liên kết</button>
+        </div>
+        <p id="form-message" class="form-message" aria-live="polite"></p>
+      </form>
+      <div class="source-setting">
+        <div class="setting-header"><p class="field-label">NGUỒN ĐỌC</p><span>02 · TruyenHay / 03 · Thư Quán</span></div>
+        <div class="segmented" role="group" aria-label="Chọn nguồn truyện">
+          <button id="source-truyenhay" type="button" class="active" aria-pressed="true">TruyenHay</button>
+          <button id="source-thuvien" type="button" aria-pressed="false">Thư Quán</button>
+        </div>
+        <details class="source-note" id="source-note">
+          <summary>Về lỗi nhảy về chương 1 <span aria-hidden="true">+</span></summary>
+          <p>TruyenHay có lỗi nút “Chương trước” và vùng chạm mép trái trên điện thoại. Khi bị chuyển sai, quay về Tủ Đọc và nhấn “Đọc tiếp”. Dấu trang đã lưu không tự đổi vì thao tác trên trang nguồn. Có thể chuyển sang Thư Quán khi nguồn chính gặp sự cố.</p>
+        </details>
+        <div class="portable-progress"><button id="copy-progress" type="button" class="portable-button">Sao chép liên kết mang dấu trang sang máy khác <span aria-hidden="true">↗</span></button><p id="portable-status" role="status" aria-live="polite"></p></div>
+        <details class="sync-panel">
+          <summary>Sao lưu & chuyển toàn bộ tiến độ <span aria-hidden="true">⌄</span></summary>
+          <p>Không cần tài khoản. Sao lưu dấu trang, mốc cao nhất và lịch sử thành tệp; nhập lại trên iPhone hoặc máy tính khác.</p>
+          <div class="sync-buttons">
+            <button id="backup-export" type="button">Xuất bản sao lưu</button>
+            <button id="backup-select" type="button">Nhập bản sao lưu</button>
+            <input id="backup-file" type="file" accept=".json,application/json" hidden aria-label="Chọn tệp sao lưu Tủ Đọc Quang Âm">
+          </div>
+          <div id="backup-preview" class="backup-preview" hidden>
+            <p id="backup-preview-text"></p>
+            <div class="sync-buttons">
+              <button id="backup-confirm" type="button">Xác nhận khôi phục</button>
+              <button id="backup-cancel" type="button">Hủy</button>
+            </div>
+          </div>
+          <p id="backup-status" class="backup-status" role="status" aria-live="polite"></p>
+          <small>Lưu thủ công trên từng thiết bị; chưa đồng bộ tự động bằng tài khoản.</small>
+        </details>
+      </div>
+    </section>
+  </div>
+  <section class="chapter-section" aria-labelledby="browse-title">
+    <div class="chapter-section-head">
+      <div><p class="eyebrow eyebrow-red">03 <span class="thin-slash">/</span> MỤC LỤC NHANH</p><h2 id="browse-title">Đọc tiếp từ đây</h2><p class="chapter-range" id="chapter-range">Chương 611–617</p></div>
+      <a class="index-link" id="full-index" href="https://truyenhay.app/quang-am-chi-ngoai-truyen-chu" target="_blank" rel="noopener noreferrer">Mục lục gốc <span aria-hidden="true">↗</span></a>
+    </div>
+    <div id="chapters" class="chapter-grid" aria-label="Các chương trước và sau"></div>
+  </section>
+  <details class="history-panel" id="history-panel">
+    <summary><span>Lịch sử các chương đã mở từ Tủ Đọc</span><span class="history-summary-right"><span id="history-count">0 mục</span><span aria-hidden="true">⌄</span></span></summary>
+    <div class="history-list" id="history-list"></div>
+  </details>
+  <p class="offline-status" id="offline-status" role="status" hidden>Thiết bị đang ngoại tuyến. Dấu trang vẫn dùng được, nhưng cần kết nối mạng để mở chương ở nguồn truyện.</p>
+  <div class="bottom-note">
+    <div><span class="note-mark">※</span> <strong>Về việc lưu dấu trang</strong></div>
+    <p>Chương cũ mở xem lại không ghi đè dấu trang chính. Nếu cần, bạn có thể khôi phục chương xa nhất từng mở hoặc dấu trang trước đó. Khi chuyển chương ngay trên TruyenHay, hãy dán liên kết để cập nhật; Tủ Đọc không thể nhận biết vị trí từng dòng trên website nguồn.</p>
+  </div>
+  <footer class="footer"><span>QUANG ÂM CHI NGOẠI <span aria-hidden="true">·</span> TỦ ĐỌC CÁ NHÂN</span><span>GitHub Pages</span></footer>
+</main>
+<nav class="mobile-dock" id="mobile-dock" data-visible="false" aria-label="Điều khiển đọc nhanh">
+  <a id="dock-previous" class="dock-side" href="https://truyenhay.app/quang-am-chi-ngoai-truyen-chu/chuong-613" target="_blank" rel="noopener noreferrer" aria-label="Mở chương trước"><span aria-hidden="true">←</span><small>Trước</small></a>
+  <a id="dock-link" class="dock-main" href="https://truyenhay.app/quang-am-chi-ngoai-truyen-chu/chuong-614" target="_blank" rel="noopener noreferrer"><span id="dock-title">Đọc tiếp chương 614</span><span aria-hidden="true">↗</span></a>
+  <a id="dock-next" class="dock-side" href="https://truyenhay.app/quang-am-chi-ngoai-truyen-chu/chuong-615" target="_blank" rel="noopener noreferrer" aria-label="Mở chương tiếp theo"><span aria-hidden="true">→</span><small>Sau</small></a>
+</nav>
+</body>
+</html>

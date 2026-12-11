@@ -1,0 +1,17 @@
+# Tệp cấu hình và thông tin xác thực cục bộ
+.env
+.env.*
+*.pem
+*.key
+*.exe
+
+# Dữ liệu sao lưu của người đọc
+quang-am-dau-trang*.json
+/titles.json
+
+# Bản lưu riêng, công cụ, hồ sơ trình duyệt và tệp tạm khi kiểm thử
+.quang-am-local-*
+node_modules/
+*.log
+Thumbs.db
+.DS_Store
