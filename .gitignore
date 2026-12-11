@@ -7,6 +7,13 @@
 
 # Dữ liệu sao lưu của người đọc
 quang-am-dau-trang*.json
+quang-am-thu-vien*.zip
+/private-library/
+*.pdf
+*.docx
+*.epub
+*.txt
+!vendor/*-LICENSE.txt
 /titles.json
 
 # Bản lưu riêng, công cụ, hồ sơ trình duyệt và tệp tạm khi kiểm thử

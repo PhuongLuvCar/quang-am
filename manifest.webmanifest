@@ -2,12 +2,13 @@
   "id":"./",
   "name":"Tủ Đọc Quang Âm",
   "short_name":"Quang Âm",
-  "description":"Đọc Quang Âm Chi Ngoại, ghi nhớ chương đã mở.",
+  "description":"Đọc từ thư viện cá nhân ngoại tuyến và lưu dấu trang nguồn trực tuyến.",
   "start_url":"./",
   "scope":"./",
   "display":"standalone",
   "background_color":"#f5f1e9",
   "theme_color":"#f5f1e9",
   "lang":"vi",
-  "icons":[{"src":"./icon.svg","type":"image/svg+xml","sizes":"any","purpose":"any maskable"}]
+  "icons":[{"src":"./icon.svg","type":"image/svg+xml","sizes":"any","purpose":"any maskable"}],
+  "shortcuts":[{"name":"Thư viện cá nhân","url":"./library.html"}]
 }
